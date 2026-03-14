@@ -1,0 +1,66 @@
+ 
+****************************************
+Report : area
+Design : bch
+Version: U-2022.12
+Date   : Fri Dec 12 17:59:22 2025
+****************************************
+
+Library(s) Used:
+
+    slow (File: /home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/SynopsysDC/db/slow.db)
+
+Number of ports:                          342
+Number of nets:                         68284
+Number of cells:                        67945
+Number of combinational cells:          58953
+Number of sequential cells:              8980
+Number of macros/black boxes:               0
+Number of buf/inv:                       9243
+Number of references:                     231
+
+Combinational area:             619355.794724
+Buf/Inv area:                    69401.593680
+Noncombinational area:          233779.511166
+Macro/Black Box area:                0.000000
+Net Interconnect area:         8315995.962280
+
+Total cell area:                853135.305889
+Total area:                    9169131.268170
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area              Local cell area
+                                  --------------------  -------------------------------- 
+Hierarchical cell                 Absolute     Percent  Combi-       Noncombi-    Black-
+                                  Total        Total    national     national     boxes   Design
+--------------------------------  -----------  -------  -----------  -----------  ------  ---------------------------------------
+bch                               853135.3059    100.0  217027.8663   25406.6835  0.0000  bch
+gf_path_bank[0].u_gf_path/exp_rom/gf10_exp
+                                   27433.3789      3.2   27433.3789       0.0000  0.0000  GF10_EXP_3
+gf_path_bank[0].u_gf_path/log_rom1/gf10_log
+                                   23072.7582      2.7   23072.7582       0.0000  0.0000  GF10_LOG_7
+gf_path_bank[0].u_gf_path/log_rom2/gf10_log
+                                   29300.5188      3.4   29300.5188       0.0000  0.0000  GF10_LOG_6
+gf_path_bank[1].u_gf_path/log_rom1/gf10_log
+                                   19935.9630      2.3   19935.9630       0.0000  0.0000  GF10_LOG_5
+gf_path_bank[1].u_gf_path/log_rom2/gf10_log
+                                   20799.9397      2.4   20799.9397       0.0000  0.0000  GF10_LOG_4
+gf_path_bank[2].u_gf_path/log_rom1/gf10_log
+                                   21534.9138      2.5   21534.9138       0.0000  0.0000  GF10_LOG_3
+gf_path_bank[2].u_gf_path/log_rom2/gf10_log
+                                   21784.4316      2.6   21784.4316       0.0000  0.0000  GF10_LOG_2
+gf_path_bank[3].u_gf_path/exp_rom/gf10_exp
+                                   20484.2232      2.4   20484.2232       0.0000  0.0000  GF10_EXP_0
+gf_path_bank[3].u_gf_path/log_rom1/gf10_log
+                                   21753.8784      2.5   21753.8784       0.0000  0.0000  GF10_LOG_1
+gf_path_bank[3].u_gf_path/log_rom2/gf10_log
+                                   22424.3514      2.6   22424.3514       0.0000  0.0000  GF10_LOG_0
+regFile_U2                        367359.7943     43.1  158986.9667  208372.8276  0.0000  regFile_NCLR_DEPTH1023_ADDR_W10_DATA_W8
+u_syndrome_update/exp_rom/gf10_exp
+                                   14816.6046      1.7   14816.6046       0.0000  0.0000  GF10_EXP_4
+--------------------------------  -----------  -------  -----------  -----------  ------  ---------------------------------------
+Total                                                   619355.7947  233779.5112  0.0000
+
+1

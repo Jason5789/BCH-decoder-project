@@ -1,0 +1,554 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'bch' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : bch
+Version: U-2022.12
+Date   : Fri Dec 12 17:59:21 2025
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: slow   Library: slow
+Wire Load Model Mode: top
+
+  Startpoint: clk_r_REG8891_S10
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: clk_r_REG280_S11
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clk_r_REG8891_S10/CK (DFFHQX8)                          0.00 #     0.00 r
+  clk_r_REG8891_S10/Q (DFFHQX8)                           0.31       0.31 r
+  U20241/Y (XNOR2X4)                                      0.20       0.52 r
+  U16530/Y (XOR2X4)                                       0.18       0.69 r
+  U16344/Y (NAND2X8)                                      0.15       0.84 f
+  U15937/Y (NAND2X8)                                      0.11       0.96 r
+  U16472/Y (OR2X8)                                        0.17       1.13 r
+  U16131/Y (INVX16)                                       0.08       1.21 f
+  U16123/Y (BUFX20)                                       0.13       1.33 f
+  U16384/Y (NAND2X6)                                      0.07       1.40 r
+  U14402/Y (NAND4X6)                                      0.12       1.52 f
+  U15641/Y (NAND2X4)                                      0.11       1.63 r
+  U16496/Y (NAND3X6)                                      0.11       1.74 f
+  U11359/Y (INVX8)                                        0.09       1.83 r
+  U16518/Y (INVX20)                                       0.08       1.91 f
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/val[4] (GF10_LOG_6)
+                                                          0.00       1.91 f
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U920/Y (INVX12)
+                                                          0.08       1.98 r
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U1147/Y (INVX8)
+                                                          0.08       2.06 f
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U1143/Y (NAND2X6)
+                                                          0.10       2.16 r
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U1376/Y (NOR2X8)
+                                                          0.09       2.25 f
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U434/Y (CLKINVX6)
+                                                          0.08       2.32 r
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U668/Y (INVX12)
+                                                          0.08       2.41 f
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U1203/Y (NAND2X8)
+                                                          0.16       2.56 r
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U308/Y (BUFX16)
+                                                          0.15       2.71 r
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U2402/Y (NAND4XL)
+                                                          0.26       2.97 f
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U246/Y (OR3X2)
+                                                          0.36       3.33 f
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U649/Y (OAI31X2)
+                                                          0.30       3.63 r
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U1537/Y (NAND4BX4)
+                                                          0.16       3.78 f
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U695/Y (NAND2X4)
+                                                          0.12       3.90 r
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U561/Y (NOR2X6)
+                                                          0.07       3.98 f
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/gf10_log[9] (GF10_LOG_6)
+                                                          0.00       3.98 f
+  U16340/Y (NAND2X8)                                      0.10       4.07 r
+  U16015/Y (NAND2X8)                                      0.14       4.21 f
+  U16014/Y (NAND4X8)                                      0.17       4.38 r
+  U13940/Y (NAND3X6)                                      0.10       4.48 f
+  U13916/Y (NAND2X4)                                      0.09       4.56 r
+  U16288/Y (AND3X8)                                       0.20       4.76 r
+  U16286/Y (INVX20)                                       0.08       4.84 f
+  U16270/Y (INVX20)                                       0.07       4.91 r
+  U16495/Y (NOR2X8)                                       0.06       4.98 f
+  U16492/Y (NOR2X8)                                       0.12       5.09 r
+  U16246/Y (INVX20)                                       0.10       5.20 f
+  U11551/Y (BUFX16)                                       0.13       5.32 f
+  U12443/Y (CLKAND2X8)                                    0.16       5.48 f
+  U16484/Y (NAND2X8)                                      0.19       5.67 r
+  U16483/Y (INVX6)                                        0.16       5.83 f
+  U23464/Y (NOR2X1)                                       0.25       6.08 r
+  U23465/Y (AOI2BB1X4)                                    0.22       6.30 r
+  U23467/Y (NAND3X4)                                      0.15       6.45 f
+  U23473/Y (NOR3X2)                                       0.24       6.69 r
+  U23474/Y (NAND4X4)                                      0.18       6.87 f
+  U16406/Y (NAND2X8)                                      0.16       7.02 r
+  U16400/Y (AOI21X4)                                      0.13       7.15 f
+  U9474/Y (NAND2X6)                                       0.12       7.28 r
+  U16399/Y (XOR2X4)                                       0.18       7.46 f
+  U9383/Y (BUFX16)                                        0.17       7.62 f
+  U15170/Y (OAI2BB1X2)                                    0.19       7.81 f
+  clk_r_REG280_S11/D (DFFHQX2)                            0.00       7.81 f
+  data arrival time                                                  7.81
+
+  clock clk (rise edge)                                   8.10       8.10
+  clock network delay (ideal)                             0.00       8.10
+  clock uncertainty                                      -0.10       8.00
+  clk_r_REG280_S11/CK (DFFHQX2)                           0.00       8.00 r
+  library setup time                                     -0.19       7.81
+  data required time                                                 7.81
+  --------------------------------------------------------------------------
+  data required time                                                 7.81
+  data arrival time                                                 -7.81
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: clk_r_REG322_S6
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: clk_r_REG306_S14
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clk_r_REG322_S6/CK (DFFHQX8)                            0.00 #     0.00 r
+  clk_r_REG322_S6/Q (DFFHQX8)                             0.26       0.26 r
+  U16766/Y (NAND2X6)                                      0.09       0.34 f
+  U16765/Y (NOR2X8)                                       0.09       0.44 r
+  U16581/Y (AND2X8)                                       0.16       0.59 r
+  U16579/Y (INVX20)                                       0.09       0.68 f
+  U16076/Y (BUFX20)                                       0.12       0.80 f
+  U18605/Y (INVX20)                                       0.09       0.89 r
+  U18173/Y (NAND2X2)                                      0.12       1.01 f
+  U17295/Y (NAND3X6)                                      0.13       1.14 r
+  U21055/Y (BUFX20)                                       0.26       1.40 r
+  U11512/Y (INVX12)                                       0.14       1.54 f
+  U11332/Y (NOR2X8)                                       0.25       1.79 r
+  U19577/Y (NAND2X4)                                      0.25       2.04 f
+  U21313/Y (INVX6)                                        0.26       2.30 r
+  U23348/Y (NAND2X1)                                      0.19       2.49 f
+  U21743/Y (NAND3X2)                                      0.20       2.69 r
+  U16957/Y (NAND3BX2)                                     0.19       2.87 r
+  U16956/Y (NAND3BX2)                                     0.20       3.08 r
+  U14230/Y (NOR2X4)                                       0.11       3.18 f
+  U14214/Y (NAND4X4)                                      0.11       3.29 r
+  U11554/Y (NOR2X2)                                       0.10       3.38 f
+  U11553/Y (AOI2BB2X4)                                    0.21       3.60 f
+  U16434/Y (NAND2X8)                                      0.15       3.74 r
+  U15342/Y (NAND2X4)                                      0.08       3.82 f
+  U16433/Y (NAND2BX4)                                     0.16       3.99 f
+  U13976/Y (NAND2X6)                                      0.10       4.09 r
+  U15938/Y (NAND4X8)                                      0.12       4.20 f
+  U16292/Y (NAND2X8)                                      0.13       4.34 r
+  U16196/Y (INVX8)                                        0.06       4.40 f
+  U12868/Y (NOR3X6)                                       0.10       4.50 r
+  U16254/Y (NAND2X6)                                      0.07       4.57 f
+  U16391/Y (AND3X8)                                       0.15       4.72 f
+  U13880/Y (INVX16)                                       0.10       4.82 r
+  U16506/Y (NOR2X8)                                       0.07       4.89 f
+  U16505/Y (NOR2X8)                                       0.08       4.97 r
+  U16451/Y (NAND2X8)                                      0.09       5.06 f
+  U27017/Y (BUFX20)                                       0.19       5.25 f
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/idx[0] (GF10_EXP_3)
+                                                          0.00       5.25 f
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U572/Y (NOR2X6)
+                                                          0.21       5.46 r
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U1173/Y (AND2X8)
+                                                          0.32       5.78 r
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U1530/Y (NAND2X6)
+                                                          0.19       5.97 f
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U1100/Y (INVX2)
+                                                          0.21       6.17 r
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U2050/Y (NOR2X2)
+                                                          0.14       6.31 f
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U134/Y (NAND3X4)
+                                                          0.17       6.48 r
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U1027/Y (NOR3X4)
+                                                          0.12       6.60 f
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U1607/Y (AOI2BB1X4)
+                                                          0.21       6.82 f
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U1137/Y (NAND3X4)
+                                                          0.11       6.93 r
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U1192/Y (NAND3X6)
+                                                          0.09       7.02 f
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U1243/Y (AND3X8)
+                                                          0.16       7.18 f
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U1121/Y (INVX16)
+                                                          0.08       7.26 r
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/gf10_exp[0] (GF10_EXP_3)
+                                                          0.00       7.26 r
+  U17746/Y (NAND2X4)                                      0.09       7.35 f
+  U17745/Y (NAND3X8)                                      0.19       7.54 r
+  U19199/Y (OAI22X4)                                      0.12       7.65 f
+  U19198/Y (OAI2BB1X4)                                    0.19       7.85 f
+  clk_r_REG306_S14/D (DFFHQX4)                            0.00       7.85 f
+  data arrival time                                                  7.85
+
+  clock clk (rise edge)                                   8.10       8.10
+  clock network delay (ideal)                             0.00       8.10
+  clock uncertainty                                      -0.10       8.00
+  clk_r_REG306_S14/CK (DFFHQX4)                           0.00       8.00 r
+  library setup time                                     -0.15       7.85
+  data required time                                                 7.85
+  --------------------------------------------------------------------------
+  data required time                                                 7.85
+  data arrival time                                                 -7.85
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: clk_r_REG8646_S7
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: clk_r_REG264_S19
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clk_r_REG8646_S7/CK (DFFHQX8)                           0.00 #     0.00 r
+  clk_r_REG8646_S7/Q (DFFHQX8)                            0.29       0.29 f
+  U17907/Y (NAND2X8)                                      0.13       0.42 r
+  U19768/Y (BUFX20)                                       0.23       0.65 r
+  U11412/Y (NAND2X4)                                      0.14       0.80 f
+  U11383/Y (INVX8)                                        0.17       0.97 r
+  U11321/Y (INVX3)                                        0.19       1.16 f
+  U26555/Y (OR2X4)                                        0.25       1.41 f
+  U19542/Y (NOR2X8)                                       0.12       1.53 r
+  U11039/Y (OAI2BB2X2)                                    0.13       1.66 f
+  U19538/Y (AOI21X4)                                      0.14       1.80 r
+  U18183/Y (OAI21X4)                                      0.10       1.91 f
+  U18182/Y (AOI21X4)                                      0.18       2.09 r
+  U19107/Y (OAI21X4)                                      0.14       2.22 f
+  U16024/Y (AOI21X4)                                      0.23       2.45 r
+  U18607/Y (INVX4)                                        0.10       2.55 f
+  U16687/Y (NAND3X6)                                      0.09       2.64 r
+  U16685/Y (NAND3X8)                                      0.13       2.77 f
+  U14184/Y (NAND2X6)                                      0.09       2.86 r
+  U16684/Y (NAND2X6)                                      0.06       2.92 f
+  U19868/Y (XNOR2X4)                                      0.17       3.09 r
+  U19039/Y (INVX3)                                        0.10       3.19 f
+  U19143/Y (OAI2BB1X4)                                    0.19       3.38 f
+  U18705/Y (NAND3X8)                                      0.16       3.54 r
+  U20158/Y (BUFX20)                                       0.16       3.71 r
+  U29029/Y (MX2X6)                                        0.27       3.97 r
+  u_syndrome_update/exp_rom/gf10_exp/idx[8] (GF10_EXP_4)
+                                                          0.00       3.97 r
+  u_syndrome_update/exp_rom/gf10_exp/U458/Y (INVX12)      0.08       4.06 f
+  u_syndrome_update/exp_rom/gf10_exp/U475/Y (INVX16)      0.09       4.15 r
+  u_syndrome_update/exp_rom/gf10_exp/U341/Y (OR2X8)       0.17       4.32 r
+  u_syndrome_update/exp_rom/gf10_exp/U1186/Y (NOR2X8)     0.11       4.43 f
+  u_syndrome_update/exp_rom/gf10_exp/U1192/Y (NAND2X2)
+                                                          0.27       4.71 r
+  u_syndrome_update/exp_rom/gf10_exp/U92/Y (INVX1)        0.34       5.05 f
+  u_syndrome_update/exp_rom/gf10_exp/U1732/Y (NOR4XL)     0.66       5.71 r
+  u_syndrome_update/exp_rom/gf10_exp/U1734/Y (NAND4XL)
+                                                          0.37       6.08 f
+  u_syndrome_update/exp_rom/gf10_exp/U1735/Y (OAI21X1)
+                                                          0.34       6.42 r
+  u_syndrome_update/exp_rom/gf10_exp/U450/Y (OAI21X1)     0.21       6.63 f
+  u_syndrome_update/exp_rom/gf10_exp/U1736/Y (OAI21X2)
+                                                          0.27       6.90 r
+  u_syndrome_update/exp_rom/gf10_exp/U172/Y (OAI21X4)     0.16       7.06 f
+  u_syndrome_update/exp_rom/gf10_exp/gf10_exp[5] (GF10_EXP_4)
+                                                          0.00       7.06 f
+  U13807/Y (NAND2X4)                                      0.10       7.16 r
+  U13784/Y (NAND2X4)                                      0.09       7.25 f
+  U16018/Y (NOR2X8)                                       0.10       7.36 r
+  U16029/Y (NAND2X8)                                      0.11       7.46 f
+  U9308/Y (BUFX6)                                         0.15       7.62 f
+  U29565/Y (AO22X4)                                       0.21       7.82 f
+  clk_r_REG264_S19/D (DFFHQX2)                            0.00       7.82 f
+  data arrival time                                                  7.82
+
+  clock clk (rise edge)                                   8.10       8.10
+  clock network delay (ideal)                             0.00       8.10
+  clock uncertainty                                      -0.10       8.00
+  clk_r_REG264_S19/CK (DFFHQX2)                           0.00       8.00 r
+  library setup time                                     -0.18       7.82
+  data required time                                                 7.82
+  --------------------------------------------------------------------------
+  data required time                                                 7.82
+  data arrival time                                                 -7.82
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: clk_r_REG322_S6
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: clk_r_REG402_S7
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clk_r_REG322_S6/CK (DFFHQX8)                            0.00 #     0.00 r
+  clk_r_REG322_S6/Q (DFFHQX8)                             0.26       0.26 r
+  U16766/Y (NAND2X6)                                      0.09       0.34 f
+  U16765/Y (NOR2X8)                                       0.09       0.44 r
+  U16581/Y (AND2X8)                                       0.16       0.59 r
+  U16579/Y (INVX20)                                       0.09       0.68 f
+  U15902/Y (BUFX16)                                       0.13       0.82 f
+  U16116/Y (INVX20)                                       0.09       0.90 r
+  U11385/Y (NAND2X4)                                      0.07       0.97 f
+  U13146/Y (AND2X6)                                       0.16       1.14 f
+  U15758/Y (NAND2X6)                                      0.09       1.22 r
+  gf_path_bank[3].u_gf_path/log_rom2/gf10_log/val[9] (GF10_LOG_0)
+                                                          0.00       1.22 r
+  gf_path_bank[3].u_gf_path/log_rom2/gf10_log/U907/Y (INVX16)
+                                                          0.09       1.31 f
+  gf_path_bank[3].u_gf_path/log_rom2/gf10_log/U749/Y (INVX16)
+                                                          0.11       1.42 r
+  gf_path_bank[3].u_gf_path/log_rom2/gf10_log/U768/Y (NAND2X4)
+                                                          0.12       1.54 f
+  gf_path_bank[3].u_gf_path/log_rom2/gf10_log/U767/Y (NOR2X2)
+                                                          0.15       1.69 r
+  gf_path_bank[3].u_gf_path/log_rom2/gf10_log/U829/Y (NAND2X2)
+                                                          0.13       1.82 f
+  gf_path_bank[3].u_gf_path/log_rom2/gf10_log/U252/Y (NOR2X6)
+                                                          0.24       2.06 r
+  gf_path_bank[3].u_gf_path/log_rom2/gf10_log/U171/Y (INVX6)
+                                                          0.18       2.24 f
+  gf_path_bank[3].u_gf_path/log_rom2/gf10_log/U962/Y (NAND3X6)
+                                                          0.19       2.43 r
+  gf_path_bank[3].u_gf_path/log_rom2/gf10_log/U1020/Y (NOR3X4)
+                                                          0.14       2.56 f
+  gf_path_bank[3].u_gf_path/log_rom2/gf10_log/U596/Y (NAND2X4)
+                                                          0.15       2.71 r
+  gf_path_bank[3].u_gf_path/log_rom2/gf10_log/U1587/Y (NOR3X4)
+                                                          0.11       2.82 f
+  gf_path_bank[3].u_gf_path/log_rom2/gf10_log/U858/Y (AOI2BB2X4)
+                                                          0.21       3.03 f
+  gf_path_bank[3].u_gf_path/log_rom2/gf10_log/U853/Y (NAND4BX4)
+                                                          0.13       3.16 r
+  gf_path_bank[3].u_gf_path/log_rom2/gf10_log/U1612/Y (AND3X6)
+                                                          0.18       3.35 r
+  gf_path_bank[3].u_gf_path/log_rom2/gf10_log/gf10_log[7] (GF10_LOG_0)
+                                                          0.00       3.35 r
+  U10881/Y (NAND2X6)                                      0.06       3.41 f
+  U18600/Y (NAND2X6)                                      0.06       3.47 r
+  U18666/Y (AND2X8)                                       0.15       3.62 r
+  U24478/S (ADDFHX4)                                      0.34       3.97 f
+  U24480/Y (AND2X8)                                       0.17       4.14 f
+  U18793/Y (NAND2X8)                                      0.07       4.20 r
+  U18881/Y (NAND2X8)                                      0.07       4.27 f
+  U16002/Y (AOI21X4)                                      0.16       4.43 r
+  U16001/Y (NAND2X8)                                      0.13       4.56 f
+  U19026/Y (OR2X8)                                        0.24       4.80 f
+  U24523/Y (OR2X8)                                        0.17       4.96 f
+  U20815/Y (AND3X8)                                       0.18       5.14 f
+  U24532/Y (INVX20)                                       0.15       5.29 r
+  gf_path_bank[3].u_gf_path/exp_rom/gf10_exp/idx[0] (GF10_EXP_0)
+                                                          0.00       5.29 r
+  gf_path_bank[3].u_gf_path/exp_rom/gf10_exp/U300/Y (INVX6)
+                                                          0.08       5.37 f
+  gf_path_bank[3].u_gf_path/exp_rom/gf10_exp/U773/Y (NAND2X8)
+                                                          0.10       5.47 r
+  gf_path_bank[3].u_gf_path/exp_rom/gf10_exp/U1470/Y (NOR2X8)
+                                                          0.13       5.60 f
+  gf_path_bank[3].u_gf_path/exp_rom/gf10_exp/U616/Y (BUFX16)
+                                                          0.16       5.76 f
+  gf_path_bank[3].u_gf_path/exp_rom/gf10_exp/U847/Y (NAND2X6)
+                                                          0.14       5.90 r
+  gf_path_bank[3].u_gf_path/exp_rom/gf10_exp/U1473/Y (NAND2X4)
+                                                          0.15       6.05 f
+  gf_path_bank[3].u_gf_path/exp_rom/gf10_exp/U75/Y (OR2X4)
+                                                          0.25       6.30 f
+  gf_path_bank[3].u_gf_path/exp_rom/gf10_exp/U1495/Y (NOR4X1)
+                                                          0.31       6.61 r
+  gf_path_bank[3].u_gf_path/exp_rom/gf10_exp/U798/Y (NAND3X2)
+                                                          0.21       6.82 f
+  gf_path_bank[3].u_gf_path/exp_rom/gf10_exp/U615/Y (AOI21X4)
+                                                          0.15       6.97 r
+  gf_path_bank[3].u_gf_path/exp_rom/gf10_exp/U1521/Y (NAND3X2)
+                                                          0.15       7.12 f
+  gf_path_bank[3].u_gf_path/exp_rom/gf10_exp/U1572/Y (NOR2X6)
+                                                          0.12       7.24 r
+  gf_path_bank[3].u_gf_path/exp_rom/gf10_exp/U590/Y (NOR2X6)
+                                                          0.08       7.32 f
+  gf_path_bank[3].u_gf_path/exp_rom/gf10_exp/gf10_exp[8] (GF10_EXP_0)
+                                                          0.00       7.32 f
+  U19623/Y (AND2X8)                                       0.17       7.49 f
+  U18889/Y (NAND2X6)                                      0.07       7.57 r
+  U13275/Y (NAND2X4)                                      0.07       7.64 f
+  U29569/Y (AO22X4)                                       0.21       7.85 f
+  clk_r_REG402_S7/D (DFFHQX4)                             0.00       7.85 f
+  data arrival time                                                  7.85
+
+  clock clk (rise edge)                                   8.10       8.10
+  clock network delay (ideal)                             0.00       8.10
+  clock uncertainty                                      -0.10       8.00
+  clk_r_REG402_S7/CK (DFFHQX4)                            0.00       8.00 r
+  library setup time                                     -0.15       7.85
+  data required time                                                 7.85
+  --------------------------------------------------------------------------
+  data required time                                                 7.85
+  data arrival time                                                 -7.85
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: clk_r_REG8891_S10
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: clk_r_REG8799_S10
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clk_r_REG8891_S10/CK (DFFHQX8)                          0.00 #     0.00 r
+  clk_r_REG8891_S10/Q (DFFHQX8)                           0.31       0.31 r
+  U20241/Y (XNOR2X4)                                      0.20       0.52 r
+  U16530/Y (XOR2X4)                                       0.18       0.69 r
+  U16344/Y (NAND2X8)                                      0.15       0.84 f
+  U15937/Y (NAND2X8)                                      0.11       0.96 r
+  U16472/Y (OR2X8)                                        0.17       1.13 r
+  U16131/Y (INVX16)                                       0.08       1.21 f
+  U16123/Y (BUFX20)                                       0.13       1.33 f
+  U16384/Y (NAND2X6)                                      0.07       1.40 r
+  U14402/Y (NAND4X6)                                      0.12       1.52 f
+  U15641/Y (NAND2X4)                                      0.11       1.63 r
+  U16496/Y (NAND3X6)                                      0.11       1.74 f
+  U11359/Y (INVX8)                                        0.09       1.83 r
+  U16518/Y (INVX20)                                       0.08       1.91 f
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/val[4] (GF10_LOG_6)
+                                                          0.00       1.91 f
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U920/Y (INVX12)
+                                                          0.08       1.98 r
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U1147/Y (INVX8)
+                                                          0.08       2.06 f
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U1143/Y (NAND2X6)
+                                                          0.10       2.16 r
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U1376/Y (NOR2X8)
+                                                          0.09       2.25 f
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U434/Y (CLKINVX6)
+                                                          0.08       2.32 r
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U668/Y (INVX12)
+                                                          0.08       2.41 f
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U1203/Y (NAND2X8)
+                                                          0.16       2.56 r
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U308/Y (BUFX16)
+                                                          0.15       2.71 r
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U2402/Y (NAND4XL)
+                                                          0.26       2.97 f
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U246/Y (OR3X2)
+                                                          0.36       3.33 f
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U649/Y (OAI31X2)
+                                                          0.30       3.63 r
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U1537/Y (NAND4BX4)
+                                                          0.16       3.78 f
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U695/Y (NAND2X4)
+                                                          0.12       3.90 r
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/U561/Y (NOR2X6)
+                                                          0.07       3.98 f
+  gf_path_bank[0].u_gf_path/log_rom2/gf10_log/gf10_log[9] (GF10_LOG_6)
+                                                          0.00       3.98 f
+  U16340/Y (NAND2X8)                                      0.10       4.07 r
+  U16015/Y (NAND2X8)                                      0.14       4.21 f
+  U16014/Y (NAND4X8)                                      0.17       4.38 r
+  U13940/Y (NAND3X6)                                      0.10       4.48 f
+  U13916/Y (NAND2X4)                                      0.09       4.56 r
+  U16288/Y (AND3X8)                                       0.20       4.76 r
+  U16286/Y (INVX20)                                       0.08       4.84 f
+  U16270/Y (INVX20)                                       0.07       4.91 r
+  U16285/Y (INVX16)                                       0.05       4.97 f
+  U16136/Y (NAND2X8)                                      0.07       5.04 r
+  U17748/Y (NAND3X8)                                      0.12       5.17 f
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/idx[8] (GF10_EXP_3)
+                                                          0.00       5.17 f
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U1273/Y (BUFX20)
+                                                          0.18       5.34 f
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U1349/Y (CLKBUFX8)
+                                                          0.18       5.52 f
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U1378/Y (NOR2X1)
+                                                          0.30       5.82 r
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U1396/Y (NAND2X4)
+                                                          0.16       5.97 f
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U955/Y (NAND2X4)
+                                                          0.16       6.14 r
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U758/Y (INVX6)
+                                                          0.10       6.23 f
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U1776/Y (NAND2X6)
+                                                          0.11       6.34 r
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U1050/Y (INVX1)
+                                                          0.15       6.49 f
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U200/Y (NAND4BX4)
+                                                          0.15       6.64 r
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U816/Y (NAND2X4)
+                                                          0.09       6.73 f
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U809/Y (NAND4X4)
+                                                          0.10       6.82 r
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U803/Y (NAND2X4)
+                                                          0.09       6.91 f
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U1179/Y (AND3X8)
+                                                          0.18       7.09 f
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/U1011/Y (INVX16)
+                                                          0.09       7.18 r
+  gf_path_bank[0].u_gf_path/exp_rom/gf10_exp/gf10_exp[9] (GF10_EXP_3)
+                                                          0.00       7.18 r
+  U14741/Y (INVX8)                                        0.05       7.23 f
+  U14737/Y (NAND2X6)                                      0.06       7.29 r
+  U12141/Y (NAND3X6)                                      0.17       7.46 f
+  U12139/Y (OAI22X2)                                      0.18       7.64 r
+  U9254/Y (OAI2BB1X2)                                     0.20       7.85 r
+  clk_r_REG8799_S10/D (DFFHQX2)                           0.00       7.85 r
+  data arrival time                                                  7.85
+
+  clock clk (rise edge)                                   8.10       8.10
+  clock network delay (ideal)                             0.00       8.10
+  clock uncertainty                                      -0.10       8.00
+  clk_r_REG8799_S10/CK (DFFHQX2)                          0.00       8.00 r
+  library setup time                                     -0.15       7.85
+  data required time                                                 7.85
+  --------------------------------------------------------------------------
+  data required time                                                 7.85
+  data arrival time                                                 -7.85
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1
